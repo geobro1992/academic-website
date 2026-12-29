@@ -1,13 +1,13 @@
 ---
 layout: course
-title: Introduction to Machine Learning
-description: This course provides an introduction to machine learning concepts, algorithms, and applications. Students will learn about supervised and unsupervised learning, model evaluation, and practical implementations.
-instructor: Prof. Example
-year: 2023
-term: Fall
-location: Main Campus, Room 301
-time: Tuesdays and Thursdays, 10:00-11:30 AM
-course_id: intro-machine-learning
+title: Wildlife Field Biology
+description: This course provides an introduction to wildlife identification, natural history, and management.
+instructor: George Brooks
+year: 2019
+term: Spring
+location: Cheatham Hall, Virginia Tech
+time:
+course_id: wildlife-field-biology
 schedule:
   - week: 1
     date: Sept 5
@@ -87,23 +87,10 @@ schedule:
 
 ## Course Overview
 
-This introductory course on machine learning covers fundamental concepts and algorithms in the field. By the end of this course, students will be able to:
+This introductory course covers the systematics, identification, and natural history of common native vertebrates and plants. By the end of this course, students will have:
 
-- Understand key machine learning paradigms and concepts
-- Implement basic machine learning algorithms
-- Evaluate and compare model performance
-- Apply machine learning techniques to real-world problems
-
-## Prerequisites
-
-- Basic knowledge of linear algebra and calculus
-- Programming experience in Python
-- Probability and statistics fundamentals
-
-## Textbooks
-
-- Primary: "Machine Learning: A Probabilistic Perspective" by Kevin Murphy
-- Reference: "Pattern Recognition and Machine Learning" by Christopher Bishop
+- Familiarity with habitats/ecosystems of western Virginia
+- Experience observing, collecting, and reporting field data
 
 ## Grading
 
