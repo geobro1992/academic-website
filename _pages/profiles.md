@@ -15,7 +15,7 @@ profiles:
     image_circular: true # crops the image to make it circular
     more_info: >
       <p>Hasler Laboratory</p>
-      <p>680 N Park St</p>
+      <p>680 N. Park St.</p>
       <p>Madison, WI 53706</p>
 #  - align: left
 #    image: prof_pic.jpg
