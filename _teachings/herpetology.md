@@ -1,13 +1,13 @@
 ---
 layout: course
-title: Data Science Fundamentals
+title: Herpetology
 description: This course covers the foundational aspects of data science, including data collection, cleaning, analysis, and visualization. Students will learn practical skills for working with real-world datasets.
-instructor: Prof. Data
-year: 2024
+instructor: George Brooks
+year: 2020
 term: Spring
-location: Science Building, Room 202
-time: Mondays and Wednesdays, 2:00-3:30 PM
-course_id: data-science-fundamentals
+location: Cheatham Hall, Virginia Tech
+time:
+course_id: herpetology
 schedule:
   - week: 1
     date: Feb 5
@@ -72,7 +72,7 @@ schedule:
 
 ## Course Overview
 
-This course provides a comprehensive introduction to data science principles and practices. Students will:
+This course provides a comprehensive introduction to reptiles and amphibians. Students will:
 
 - Learn the end-to-end data science workflow
 - Gain practical experience with data manipulation tools
@@ -81,14 +81,13 @@ This course provides a comprehensive introduction to data science principles and
 
 ## Prerequisites
 
-- Basic programming knowledge (preferably in Python)
-- Introductory statistics
-- Comfort with basic algebra
+- Wildlife Field Biology
+- Evolutionary Biology
+- Principles of Biology
 
 ## Textbooks
 
-- "Python for Data Analysis" by Wes McKinney
-- "Data Science from Scratch" by Joel Grus
+- "Herpetology" by Harvey Pough
 
 ## Grading
 
