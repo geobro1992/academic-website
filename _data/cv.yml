@@ -497,7 +497,61 @@ cv:
         releaseDate: 2019
         url: https://doi.org/10.1643/CH-18-068
         summary: 
+
+
+    Invited Seminars:
+      - name: Climate Resilience of Fisheries
+        date: 2026
+        location: Biology Colloquium, UW-Madison
+
+      - name: Fisheries Sustainability
+        date: 2026
+        location: Outdoor Writers Association of America Annual Conference
         
+      - name: Invasive Species Management
+        date: 2026
+        location: Wisconsin Lake Monitoring and Protection Network
+
+      - name: Species Status Assessments
+        date: 2026
+        location: Department of Forest and Wildlife Ecology, UW-Madison
+
+      - name: Quantitative Methods in Ecology
+        date: 2025
+        location: Department of Integrative Biology, UW-Madison
+
+      - name: Amphibian Conservation
+        date: 2025
+        location: Center for Applied Population Biology, Lincoln Park Zoo
+
+      - name: Life-History Evolution
+        date: 2025
+        location: School of Natural Sciences, Macquarie University
+
+      - name: Population Dynamics
+        date: 2024
+        location: Department of Forest and Wildlife Ecology, UW-Madison
+
+      - name: Evolutionary Ecology
+        date: 2023
+        location: Department of Biology, The Citadel
+
+      - name: Animal Behavior
+        date: 2023
+        location: Department of Biology, Randolph College
+
+      - name: Population Dynamics
+        date: 2021, 2022, 2023, 2024, 2025
+        location: Department of Fish and Wildlife Conservation, Virginia Tech
+
+      - name: Wildlife Biology
+        date: 2022
+        location: Department of Biology, Randolph College
+
+      - name: Graduate Seminar
+        date: 2019, 2020, 2021, 2022
+        location: Department of Fish and Wildlife Conservation, Virginia Tech
+    
     Teaching:
       - name: Inclusive Pedagogy
         date: 2022
