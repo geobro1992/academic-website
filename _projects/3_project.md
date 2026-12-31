@@ -24,17 +24,6 @@ Every plant, every animal, every microbe; we are all living on borrowed time.
 <br />
 <br />
 
-### Contents
-[1. Time Immemorial](#time-immemorial)\
-[2. Life in the Fast Lane](#life-in-the-fast-lane)\
-[3. Life in the Slow Lane](#life-in-the-slow-lane)\
-[4. Analog vs Digital](#analog-vs-digital)\
-[5. In the Midnight Hour](#in-the-midnight-hour)\
-[6. A Change of Pace](#a-change-of-pace)
-<br />
-<br />
-
-
 ## Time Immemorial
 _Death comes to all. But great achievements build a monument which shall endure until the sun grows cold._\
 ~ George Fabricius
