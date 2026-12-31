@@ -121,6 +121,70 @@ cv:
         date: 2019
         awarder: Virginia Tech
 
+   PI or Co_PI Grants:
+      - name: "Wisconsin Department of Natural Resources"
+        date: 2026
+        location: "Co-PI ($120,000)"
+        summary: "Project Title: Investigating biotic resistance as a tool for invasive species management and native aquatic plant restoration"
+
+      - name: "U.S. Fish and Wildlife Service State Wildlife Grant"
+        date: 2024
+        location: "Co-PI ($300,000)"
+        summary: "Project Title: Restoring degraded wetlands to reverse imperiled species decline"
+
+      - name: "U.S. Department of Agriculture Natural Resources Conservation Service"
+        date: 2023
+        location: "Co-PI ($200,000)"
+        summary: "Project Title: Creating a framework to guide restoration and management of longleaf pine embedded wetlands in the southeastern United States"
+
+      - name: "University Libraries Collaborative Research Grant"
+        date: 2022
+        location: "PI ($10,000)"
+        summary: "Project Title: Wetland loss along the Blue Ridge Parkway"
+
+      - name: "The Society for the Study of Amphibians and Reptiles Roger Conant Grant in Herpetology"
+        date: 2019
+        location: "PI ($500)"
+        summary: "Project Title: Temporal patterns in the reproductive ecology of the Florida Bog Frog"
+
+   
+   Collaborative Grants:
+      - name: "U.S. Fish and Wildlife Service"
+        date: 2024
+        location: "($450,000)"
+        summary: "Project Title: Flatwoods Salamander Monitoring and Endangered Species Management on Eglin Air Force Base, Florida"
+
+      - name: "U.S. Fish and Wildlife Service"
+        date: 2023
+        location: "($165,000)"
+        summary: "Project Title: Endangered Species Adaptive Management and Monitoring on Eglin Air Force Base, Florida"
+
+      - name: "U.S. Department of Defense Strategic Environmental Research and Development Program"
+        date: 2023
+        location: "($27,000)"
+        summary: "Project Title: Predicting the persistence of salamanders: Consequences of phenological shifts for species of management concern on DoD lands"
+
+   Internal Grants:
+      - name: "Virginia Tech Postdoctoral Association Travel Grant"
+        date: 2023
+        location: "($500)"
+        summary: "Funds to attend the Joint Meeting of Ichthyologists and Herpetologists, Norfolk, VA, USA"
+
+      - name: "College of Natural Resources Instructional Support Fund"
+        date: 2019
+        location: "($2,000)"
+        summary: "Funds to purchase teaching microscopes"
+
+      - name: "Fish and Wildlife Graduate Student Association Travel Grant"
+        date: 2019
+        location: "($600)"
+        summary: "Funds to attend the Joint Meeting of Ichthyologists and Herpetologists, Snowbird, UT, USA"
+   
+      - name: "Virginia Tech Graduate Student Association Travel Fund"
+        date: 2018
+        location: "($250)"
+        summary: "Funds to attend the Joint Meeting of Ichthyologists and Herpetologists, Rochester, NY, USA"
+   
     Publications:
       - title: Niche overlap predicts response to invasion in aquatic plant communities
         authors:
@@ -434,41 +498,54 @@ cv:
         url: https://doi.org/10.1643/CH-18-068
         summary: 
         
-    Skills:
-      - name: Physics
-        level: Master
-        icon: fa-solid fa-hashtag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+    Teaching:
+      - name: Inclusive Pedagogy
+        date: 2022
+        level: Instructor
 
-    Interests:
-      - name: Physics
-        icon: fa-solid fa-tag
-        keywords: "Quantum Mechanics, Quantum Computing, Quantum Information, Quantum Cryptography, Quantum Communication, Quantum Teleportation"
+      - name: Introduction to Ecological Modeling in R
+        date: 2022
+        level: Instructor
 
-    Certificates:
-      - name: Machine Learning
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-location-dot
+      - name: 4344 Herpetology
+        date: 2020
+        level: Instructor
 
-      - name: Quantum Computing
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-tag
+      - name: 2324 Wildlife Field Biology
+        date: 2019
+        level: Instructor
 
-      - name: Quantum Information
-        date: 2018-01-01
-        issuer: Stanford University
-        icon: fa-solid fa-envelope
+      - name: 4984 Natural History Collections and Curation
+        date: 2019
+        level: Course Assistant
+        
+      - name: 4994 Undergraduate Research
+        date: 2018, 2019
+        level: Mentor
+    
+      - name: 2324 Wildlife Field Biology
+        date: 2016, 2017, 2018
+        level: Teaching Assistant
 
-    Projects:
-      - name: Quantum Computing
-        summary: Quantum computing is the use of quantum-mechanical phenomena such as superposition and entanglement to perform computation. Computers that perform quantum computations are known as quantum computers.
-        highlights:
-          - Quantum Teleportation
-          - Quantum Cryptography
-        start_date: 2018-01-01
-        end_date: 2018-01-01
+  Certificates:
+      - name: Using Writing to Teach
+        issuer: UW-Madison
+      - name: Anti-Racist Teaching
+        issuer: Virginia Tech
+      - name: Creating an Inclusive Workplace
+        issuer: Virginia Tech
+      - name: Certificate of Professional Development
+        issuer: Virginia Tech
+      - name: Reducing Implicit Bias and Stereotype Threat in the Classroom
+        issuer: Virginia Tech
+      - name: Advancing Diversity Workshop
+        issuer: Virginia Tech
+      - name: Preparing the Future Professoriate Certificate
+        issuer: Virginia Tech
+      - name: Disrupting Academic Bullying Workshop
+        issuer: Virginia Tech
+      - name: Graduate Education Development Institute Pedagogy Certificate
+        issuer: Virginia Tech
 
     References:
       - name: Professor Carola Haas
